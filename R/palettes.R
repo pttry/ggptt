@@ -57,6 +57,7 @@ ptt_pal <- function(n = NULL){
 ptt_pal_lg <- function(n = NULL){
   ggptt_pal(n, "ptt", last_grey = TRUE)
 }
+# [1] "#00713D" "#00627D" "#C36B0D" "#330099" "#FF6600" "#00A756" "#1FBADB" "#F3CF95" "#6666CC" "#FFCC00"
 
 #' Color palette VNK.
 #'
