@@ -7,7 +7,7 @@ Authors@R: c(person("Janne", "Huovari", email = "janne.huovari@ptt.fi", role = c
 Description: A collection of ggplot2 themes and functions for use in PTT.
 License: GPL-3
 Depends:
-    R (>= 2.10),
+    R (>= 3.5),
     ggplot2
 Imports:
     dplyr,
